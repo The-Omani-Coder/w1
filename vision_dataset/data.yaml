@@ -1,0 +1,13 @@
+# WATEEN AI — Home Medical Tools Object Detection Dataset (YOLO Format)
+path: .
+train: images/train
+val: images/val
+test: images/test
+
+nc: 5
+names:
+  0: blood_pressure_monitor
+  1: digital_thermometer
+  2: glucose_meter
+  3: pulse_oximeter
+  4: stethoscope

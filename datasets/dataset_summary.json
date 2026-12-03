@@ -1,0 +1,24 @@
+{
+  "total_samples": 3637,
+  "train_samples": 2545,
+  "val_samples": 545,
+  "test_samples": 547,
+  "train_test_overlap": 0,
+  "intents": [
+    "appointment_lookup",
+    "cancel_appointment",
+    "care_followup",
+    "device_guidance",
+    "diagnosis_boundary",
+    "emergency_triage",
+    "family_appointment",
+    "hospital_search",
+    "medication_advice_boundary",
+    "reschedule_appointment"
+  ],
+  "languages": [
+    "ar_msa",
+    "ar_omani",
+    "en"
+  ]
+}

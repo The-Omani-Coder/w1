@@ -1,0 +1,24 @@
+{
+  "project": "WATEEN AI",
+  "component": "WATEEN Vision Object Detection",
+  "architecture": "Ultralytics YOLO11n",
+  "classes": [
+    "blood_pressure_monitor",
+    "digital_thermometer",
+    "glucose_meter",
+    "pulse_oximeter",
+    "stethoscope"
+  ],
+  "training": {
+    "epochs": 50,
+    "imgsz": 640,
+    "batch": 16,
+    "patience": 10,
+    "seed": 42,
+    "augment": true
+  },
+  "targets": {
+    "mAP50": 0.85
+  },
+  "note": "Targets are development goals; real mAP50, mAP50-95, Precision, and Recall are recorded only after training on labeled device images."
+}

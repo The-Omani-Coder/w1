@@ -1,0 +1,34 @@
+{
+  "project": "WATEEN AI",
+  "component": "WATEEN Micro LLM",
+  "base_model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "license": "Apache-2.0",
+  "parameters": "494M",
+  "fine_tuning_method": "LoRA (PEFT)",
+  "lora": {
+    "r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "target_modules": ["q_proj", "k_proj", "v_proj", "o_proj", "gate_proj", "up_proj", "down_proj"]
+  },
+  "training": {
+    "epochs": 4,
+    "learning_rate": 0.0002,
+    "batch_size": 8,
+    "gradient_accumulation_steps": 4,
+    "max_seq_length": 384,
+    "seed": 42,
+    "early_stopping_patience": 2
+  },
+  "splits": {
+    "train_ratio": 0.70,
+    "val_ratio": 0.15,
+    "test_ratio": 0.15
+  },
+  "targets": {
+    "intent_accuracy": 0.90,
+    "macro_f1": 0.90,
+    "json_validity_rate": 0.98
+  },
+  "note": "Targets are development goals, not reported results. Actual metrics are populated only from evaluate_micro_llm.py output."
+}

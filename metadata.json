@@ -1,0 +1,6 @@
+{
+  "name": "WATEEN AI | وَتِين",
+  "description": "منظومة ذكاء اصطناعي استباقية لتحسين كفاءة الرعاية الصحية وإدارة المواعيد والتنبؤ بالازدحام في سلطنة عُمان — Predict. Connect. Care.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

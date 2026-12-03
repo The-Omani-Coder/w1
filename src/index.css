@@ -1,0 +1,72 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+@layer base {
+  :root {
+    --font-sans-ar: "IBM Plex Sans Arabic", "Plus Jakarta Sans", system-ui, sans-serif;
+    --font-mono-tech: "JetBrains Mono", monospace;
+    --wateen-bg: #F7F8F6;
+    --wateen-surface: #FFFFFF;
+    --wateen-ink: #111816;
+    --wateen-muted: #4F5E59;
+    --wateen-accent: #0F6B5E;
+    --wateen-gold: #B5812A;
+    --wateen-border: #E2E6E0;
+  }
+
+  html {
+    font-family: var(--font-sans-ar);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--wateen-bg);
+    color: var(--wateen-ink);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.font-mono-tech {
+  font-family: var(--font-mono-tech);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Accessibility Modes */
+html.a11y-font-lg {
+  font-size: 18px;
+}
+
+html.a11y-font-xl {
+  font-size: 20px;
+}
+
+html.a11y-high-contrast body {
+  background-color: #FFFFFF !important;
+  color: #000000 !important;
+}
+
+html.a11y-high-contrast .hc-surface {
+  border-color: #000000 !important;
+  border-width: 2px !important;
+}
+
+html.a11y-reduced-motion *,
+html.a11y-reduced-motion *::before,
+html.a11y-reduced-motion *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+}
+
+html.a11y-colorblind .cb-pattern-high {
+  background-image: repeating-linear-gradient(45deg, transparent, transparent 6px, rgba(0, 0, 0, 0.07) 6px, rgba(0, 0, 0, 0.07) 12px);
+}
+
+/* Leaflet map container adjustments */
+.leaflet-container {
+  font-family: var(--font-sans-ar);
+  z-index: 1;
+}

@@ -1,0 +1,35 @@
+services:
+  - type: web
+    name: wateen-ai-web
+    runtime: node
+    plan: starter
+    buildCommand: npm install --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: "22"
+      - key: PORT
+        value: 3000
+      - key: AI_PROVIDER
+        value: gemini
+      - key: GEMINI_MODEL
+        value: gemini-4-hydrogen
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: MICRO_LLM_ENDPOINT
+        sync: false
+      - key: VISION_ENDPOINT
+        sync: false
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: DATABASE_PATH
+        value: /var/data/wateen.db
+    disk:
+      name: wateen-sqlite-data
+      mountPath: /var/data
+      sizeGB: 1
